@@ -3,10 +3,6 @@
 **Exploring Generative AI through hands-on implementations, experiments, and practical projects.**
 
 
-
-\
-
-
 ## About This Repository
 
 Welcome to **GenAI**!
@@ -169,12 +165,6 @@ If you find a bug or have an idea for improvement:
 
 **Kabi Raj Joshi**
 
-B.Tech Computer Science & Engineering
-
-Interested in Artificial Intelligence, Machine Learning, Generative AI, and Software Development.
-
----
-
 If you find this repository useful, consider giving it a ⭐!
 
-**Learn. Build. Experiment. Repeat.**
+**Eat, Sleep, Code and Repeat.**
