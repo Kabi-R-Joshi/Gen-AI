@@ -1,4 +1,4 @@
-from langchain_community.retrievers import WikipediaRetriever
+from langchain_community.retrievers import WikipediaRetriever # for using this // python -m pip install wikipedia //
 # Initialize the retriever (optional: set language and top_k)
 retriever = WikipediaRetriever(top_k_results=2, lang="en")
 
